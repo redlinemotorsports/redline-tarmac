@@ -1,8 +1,8 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2026-11-30T03:27:31.548Z",
+  "updatedAt": "2026-11-30T15:27:34.704Z",
   "status": "ok",
-  "articleCount": 32,
+  "articleCount": 33,
   "sources": [
     {
       "name": "FIA",
@@ -31,6 +31,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "FIA confirms seven-round calendar for 75th European Rally Championship season",
+      "source": "FIA",
+      "sourceType": "OFFICIAL",
+      "publishedAt": "2026-11-30T10:11:00.000Z",
+      "url": "https://www.fia.com/news/fia-confirms-seven-round-calendar-75th-european-rally-championship-season"
+    },
     {
       "title": "Toyota’s Quintero and Short secure W2RC Drivers’ and Navigators’ titles at the 35th Abu Dhabi Desert Challenge",
       "source": "FIA",
