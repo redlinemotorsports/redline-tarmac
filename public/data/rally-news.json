@@ -1,8 +1,8 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2026-12-02T04:29:22.745Z",
+  "updatedAt": "2026-12-03T05:02:24.927Z",
   "status": "ok",
-  "articleCount": 34,
+  "articleCount": 35,
   "sources": [
     {
       "name": "FIA",
@@ -31,6 +31,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "Will Rovanperä struggle with the same WRC issue in 2027?",
+      "source": "DirtFish",
+      "sourceType": "INDEPENDENT",
+      "publishedAt": "2026-12-02T09:01:52.000Z",
+      "url": "https://dirtfish.com/rally/wrc/will-rovanpera-struggle-with-the-same-wrc-issue-in-2027/"
+    },
     {
       "title": "What’s new on Hyundai’s updated i20 N Rally2 Evo",
       "source": "DirtFish",
