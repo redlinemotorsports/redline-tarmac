@@ -1,8 +1,8 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2026-12-05T04:22:41.487Z",
+  "updatedAt": "2026-12-05T14:22:38.809Z",
   "status": "ok",
-  "articleCount": 36,
+  "articleCount": 38,
   "sources": [
     {
       "name": "FIA",
@@ -31,6 +31,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "Kristoffersson takes control in Jakarta as FIA Rallycross World Cup delivers dramatic opening day",
+      "source": "FIA",
+      "sourceType": "OFFICIAL",
+      "publishedAt": "2026-12-05T12:43:00.000Z",
+      "url": "https://www.fia.com/news/kristoffersson-takes-control-jakarta-fia-rallycross-world-cup-delivers-dramatic-opening-day"
+    },
+    {
+      "title": "10 fun facts about WRC 2026",
+      "source": "DirtFish",
+      "sourceType": "INDEPENDENT",
+      "publishedAt": "2026-12-05T10:33:46.000Z",
+      "url": "https://dirtfish.com/rally/wrc/10-fun-facts-about-wrc-2026/"
+    },
     {
       "title": "FIA Rallycross World Cup Of Indonesia Preview",
       "source": "FIA",
