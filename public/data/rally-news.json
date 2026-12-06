@@ -1,8 +1,8 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2026-12-06T13:30:02.336Z",
+  "updatedAt": "2026-12-06T21:53:21.364Z",
   "status": "ok",
-  "articleCount": 38,
+  "articleCount": 40,
   "sources": [
     {
       "name": "FIA",
@@ -31,6 +31,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "Rovanperä makes winning comeback to rallying",
+      "source": "DirtFish",
+      "sourceType": "INDEPENDENT",
+      "publishedAt": "2026-12-06T15:03:09.000Z",
+      "url": "https://dirtfish.com/rally/wrc/rovanpera-makes-winning-comeback-to-rallying/"
+    },
+    {
+      "title": "Kristoffersson crowned inaugural FIA Rallycross World Cup winner in Jakarta",
+      "source": "FIA",
+      "sourceType": "OFFICIAL",
+      "publishedAt": "2026-12-06T14:25:00.000Z",
+      "url": "https://www.fia.com/news/kristoffersson-crowned-inaugural-fia-rallycross-world-cup-winner-jakarta"
+    },
     {
       "title": "Kristoffersson takes control in Jakarta as FIA Rallycross World Cup delivers dramatic opening day",
       "source": "FIA",
