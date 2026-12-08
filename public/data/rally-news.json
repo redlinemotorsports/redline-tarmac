@@ -1,8 +1,8 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2026-12-08T05:01:46.612Z",
+  "updatedAt": "2026-12-08T16:43:35.147Z",
   "status": "ok",
-  "articleCount": 40,
+  "articleCount": 43,
   "sources": [
     {
       "name": "FIA",
@@ -31,6 +31,27 @@
     }
   ],
   "articles": [
+    {
+      "title": "Remembering Martin Sharp: One of WRC’s best journalists",
+      "source": "DirtFish",
+      "sourceType": "INDEPENDENT",
+      "publishedAt": "2026-12-08T15:01:18.000Z",
+      "url": "https://dirtfish.com/rally/wrc/remembering-martin-sharp-one-of-wrcs-best-journalists/"
+    },
+    {
+      "title": "FIA Esports Global Rally Tour to crown its first champion in Shanghai",
+      "source": "FIA",
+      "sourceType": "OFFICIAL",
+      "publishedAt": "2026-12-08T12:26:00.000Z",
+      "url": "https://www.fia.com/news/fia-esports-global-rally-tour-crown-its-first-champion-shanghai"
+    },
+    {
+      "title": "A drivers’ impression of Hyundai’s updated Rally2 car",
+      "source": "DirtFish",
+      "sourceType": "INDEPENDENT",
+      "publishedAt": "2026-12-08T09:29:43.000Z",
+      "url": "https://dirtfish.com/rally/wrc/a-drivers-impression-of-hyundais-updated-rally2-car/"
+    },
     {
       "title": "Rovanperä makes winning comeback to rallying",
       "source": "DirtFish",
