@@ -1,8 +1,8 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2026-12-10T06:52:59.314Z",
+  "updatedAt": "2026-12-11T00:11:39.599Z",
   "status": "ok",
-  "articleCount": 44,
+  "articleCount": 46,
   "sources": [
     {
       "name": "FIA",
@@ -31,6 +31,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "Super license system added to WRC from 2027",
+      "source": "DirtFish",
+      "sourceType": "INDEPENDENT",
+      "publishedAt": "2026-12-10T11:54:19.000Z",
+      "url": "https://dirtfish.com/rally/wrc/super-license-system-added-to-wrc-from-2027/"
+    },
+    {
+      "title": "Rally Super Licences and a New Era of V8s in Formula 1 Confirmed at Final FIA World Motor Sport Council of 2026",
+      "source": "FIA",
+      "sourceType": "OFFICIAL",
+      "publishedAt": "2026-12-10T03:27:00.000Z",
+      "url": "https://www.fia.com/news/rally-super-licences-and-new-era-v8s-formula-1-confirmed-final-fia-world-motor-sport-council"
+    },
     {
       "title": "The woman who’s seen rallying from every angle",
       "source": "DirtFish",
