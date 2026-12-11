@@ -1,8 +1,8 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2026-12-11T00:11:39.599Z",
+  "updatedAt": "2026-12-11T15:06:34.314Z",
   "status": "ok",
-  "articleCount": 46,
+  "articleCount": 47,
   "sources": [
     {
       "name": "FIA",
@@ -31,6 +31,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "Project Rally One adds Jean-Joseph to WRC leadership team",
+      "source": "DirtFish",
+      "sourceType": "INDEPENDENT",
+      "publishedAt": "2026-12-11T10:22:15.000Z",
+      "url": "https://dirtfish.com/rally/wrc/project-rally-one-adds-jean-joseph-to-wrc-leadership-team/"
+    },
     {
       "title": "Super license system added to WRC from 2027",
       "source": "DirtFish",
