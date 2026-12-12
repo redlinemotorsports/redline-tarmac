@@ -1,8 +1,8 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2026-12-11T15:06:34.314Z",
+  "updatedAt": "2026-12-12T07:44:17.854Z",
   "status": "ok",
-  "articleCount": 47,
+  "articleCount": 48,
   "sources": [
     {
       "name": "FIA",
@@ -31,6 +31,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "FIA GENERAL ASSEMBLIES: DECEMBER 2026",
+      "source": "FIA",
+      "sourceType": "OFFICIAL",
+      "publishedAt": "2026-12-12T04:23:00.000Z",
+      "url": "https://www.fia.com/news/fia-general-assemblies-december-2026"
+    },
     {
       "title": "Project Rally One adds Jean-Joseph to WRC leadership team",
       "source": "DirtFish",
