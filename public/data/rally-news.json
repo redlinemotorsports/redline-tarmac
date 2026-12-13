@@ -1,6 +1,6 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2026-12-12T07:44:17.854Z",
+  "updatedAt": "2026-12-13T00:08:51.249Z",
   "status": "ok",
   "articleCount": 48,
   "sources": [
@@ -31,6 +31,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "FIA CROWNS 2026 WORLD CHAMPIONS AT SPECTACULAR SHANGHAI AWARDS SHOW",
+      "source": "FIA",
+      "sourceType": "OFFICIAL",
+      "publishedAt": "2026-12-12T16:44:00.000Z",
+      "url": "https://www.fia.com/news/fia-crowns-2026-world-champions-spectacular-shanghai-awards-show"
+    },
+    {
+      "title": "The most political and emotional season in WRC history",
+      "source": "DirtFish",
+      "sourceType": "INDEPENDENT",
+      "publishedAt": "2026-12-12T11:40:16.000Z",
+      "url": "https://dirtfish.com/rally/wrc/the-most-political-and-emotional-season-in-wrc-history/"
+    },
     {
       "title": "FIA GENERAL ASSEMBLIES: DECEMBER 2026",
       "source": "FIA",
@@ -352,20 +366,6 @@
       "sourceType": "INDEPENDENT",
       "publishedAt": "2026-11-13T09:01:07.000Z",
       "url": "https://dirtfish.com/rally/wrc/the-first-african-to-win-a-european-rally-title/"
-    },
-    {
-      "title": "Rally Argentina set for WRC return in 2028",
-      "source": "DirtFish",
-      "sourceType": "INDEPENDENT",
-      "publishedAt": "2026-11-12T14:01:13.000Z",
-      "url": "https://dirtfish.com/rally/wrc/rally-argentina-set-for-wrc-return-in-2028/"
-    },
-    {
-      "title": "FIA CONFIRMS PATH FOR ARGENTINA’S RETURN TO THE FIA WORLD RALLY CHAMPIONSHIP FROM 2028",
-      "source": "FIA",
-      "sourceType": "OFFICIAL",
-      "publishedAt": "2026-11-12T13:07:00.000Z",
-      "url": "https://www.fia.com/news/fia-confirms-path-argentinas-return-fia-world-rally-championship-2028"
     }
   ]
 }
