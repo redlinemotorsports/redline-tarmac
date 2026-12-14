@@ -1,6 +1,6 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2026-12-14T05:05:05.629Z",
+  "updatedAt": "2026-12-14T22:40:02.510Z",
   "status": "ok",
   "articleCount": 47,
   "sources": [
@@ -31,6 +31,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "Paddon wants more WRC, but what are his options?",
+      "source": "DirtFish",
+      "sourceType": "INDEPENDENT",
+      "publishedAt": "2026-12-14T09:14:05.000Z",
+      "url": "https://dirtfish.com/rally/wrc/paddon-wants-more-wrc-but-what-are-his-options/"
+    },
     {
       "title": "What you can learn about WRC by visiting F1",
       "source": "DirtFish",
@@ -352,13 +359,6 @@
       "sourceType": "OFFICIAL",
       "publishedAt": "2026-11-15T09:04:00.000Z",
       "url": "https://www.fia.com/news/2026-fia-european-baja-cup-titles-polish-duo-wiatr-and-laskawiec-after-hungarian-baja-victory"
-    },
-    {
-      "title": "What a WRC driver can learn by co-driving",
-      "source": "DirtFish",
-      "sourceType": "INDEPENDENT",
-      "publishedAt": "2026-11-14T09:51:56.000Z",
-      "url": "https://dirtfish.com/rally/wrc/what-a-wrc-driver-can-learn-by-co-driving/"
     }
   ]
 }
