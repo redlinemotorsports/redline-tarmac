@@ -1,8 +1,8 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2026-12-13T13:28:57.111Z",
+  "updatedAt": "2026-12-14T05:05:05.629Z",
   "status": "ok",
-  "articleCount": 46,
+  "articleCount": 47,
   "sources": [
     {
       "name": "FIA",
@@ -17,7 +17,7 @@
     {
       "name": "DirtFish",
       "type": "INDEPENDENT",
-      "status": "unavailable"
+      "status": "ok"
     },
     {
       "name": "Autosport",
@@ -31,6 +31,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "What you can learn about WRC by visiting F1",
+      "source": "DirtFish",
+      "sourceType": "INDEPENDENT",
+      "publishedAt": "2026-12-13T10:13:45.000Z",
+      "url": "https://dirtfish.com/rally/wrc/what-you-can-learn-about-wrc-by-visiting-f1/"
+    },
     {
       "title": "FIA CROWNS 2026 WORLD CHAMPIONS AT SPECTACULAR SHANGHAI AWARDS SHOW",
       "source": "FIA",
