@@ -1,8 +1,8 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2026-12-14T22:40:02.510Z",
+  "updatedAt": "2026-12-15T16:49:33.887Z",
   "status": "ok",
-  "articleCount": 47,
+  "articleCount": 48,
   "sources": [
     {
       "name": "FIA",
@@ -31,6 +31,20 @@
     }
   ],
   "articles": [
+    {
+      "title": "Lancia will compete at WRC’s top level in 2027",
+      "source": "DirtFish",
+      "sourceType": "INDEPENDENT",
+      "publishedAt": "2026-12-15T13:00:55.000Z",
+      "url": "https://dirtfish.com/rally/lancia-will-compete-at-wrcs-top-level-in-2027/"
+    },
+    {
+      "title": "Spending WRC off-season co-driving your dad",
+      "source": "DirtFish",
+      "sourceType": "INDEPENDENT",
+      "publishedAt": "2026-12-15T09:20:11.000Z",
+      "url": "https://dirtfish.com/rally/wrc/spending-wrc-off-season-co-driving-your-dad/"
+    },
     {
       "title": "Paddon wants more WRC, but what are his options?",
       "source": "DirtFish",
@@ -352,13 +366,6 @@
       "sourceType": "INDEPENDENT",
       "publishedAt": "2026-11-16T08:55:28.000Z",
       "url": "https://dirtfish.com/rally/wrc/rovanpera-still-plans-to-go-racing-despite-wrc-return/"
-    },
-    {
-      "title": "2026 FIA European Baja Cup titles for Polish duo of Wiatr and Łaskawiec after Hungarian Baja victory",
-      "source": "FIA",
-      "sourceType": "OFFICIAL",
-      "publishedAt": "2026-11-15T09:04:00.000Z",
-      "url": "https://www.fia.com/news/2026-fia-european-baja-cup-titles-polish-duo-wiatr-and-laskawiec-after-hungarian-baja-victory"
     }
   ]
 }
