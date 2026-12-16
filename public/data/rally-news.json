@@ -1,8 +1,8 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2026-12-16T08:03:57.899Z",
+  "updatedAt": "2026-12-16T18:56:53.363Z",
   "status": "ok",
-  "articleCount": 48,
+  "articleCount": 51,
   "sources": [
     {
       "name": "FIA",
@@ -31,6 +31,34 @@
     }
   ],
   "articles": [
+    {
+      "title": "MOMENTOUS DEAL SECURES LONG-TERM FUTURE FOR FIA RALLY-RAID WORLD CHAMPIONSHIP",
+      "source": "FIA",
+      "sourceType": "OFFICIAL",
+      "publishedAt": "2026-12-16T15:18:00.000Z",
+      "url": "https://www.fia.com/news/momentous-deal-secures-long-term-future-fia-rally-raid-world-championship"
+    },
+    {
+      "title": "Who is Armstrong’s new co-driver?",
+      "source": "DirtFish",
+      "sourceType": "INDEPENDENT",
+      "publishedAt": "2026-12-16T13:07:57.000Z",
+      "url": "https://dirtfish.com/rally/wrc/who-is-armstrongs-new-co-driver/"
+    },
+    {
+      "title": "Why Ford M-Sport signed Virves",
+      "source": "DirtFish",
+      "sourceType": "INDEPENDENT",
+      "publishedAt": "2026-12-16T13:06:57.000Z",
+      "url": "https://dirtfish.com/rally/wrc/why-ford-m-sport-signed-virves/"
+    },
+    {
+      "title": "Ford adds Virves to expanded WRC 2027 driver lineup",
+      "source": "DirtFish",
+      "sourceType": "INDEPENDENT",
+      "publishedAt": "2026-12-16T13:00:18.000Z",
+      "url": "https://dirtfish.com/rally/wrc/ford-adds-virves-to-expanded-wrc-2027-driver-lineup/"
+    },
     {
       "title": "Lancia will compete at WRC’s top level in 2027",
       "source": "DirtFish",
@@ -359,13 +387,6 @@
       "sourceType": "OFFICIAL",
       "publishedAt": "2026-11-17T09:55:00.000Z",
       "url": "https://www.fia.com/news/wrc-commission-meeting-16112026-media-update"
-    },
-    {
-      "title": "Rovanperä still plans to go racing, despite WRC return",
-      "source": "DirtFish",
-      "sourceType": "INDEPENDENT",
-      "publishedAt": "2026-11-16T08:55:28.000Z",
-      "url": "https://dirtfish.com/rally/wrc/rovanpera-still-plans-to-go-racing-despite-wrc-return/"
     }
   ]
 }
