@@ -1,8 +1,8 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2026-12-17T15:05:22.203Z",
+  "updatedAt": "2026-12-17T19:44:50.335Z",
   "status": "ok",
-  "articleCount": 45,
+  "articleCount": 46,
   "sources": [
     {
       "name": "FIA",
@@ -31,6 +31,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "Project Rally One picks its Monte Carlo drivers",
+      "source": "DirtFish",
+      "sourceType": "INDEPENDENT",
+      "publishedAt": "2026-12-17T16:19:29.000Z",
+      "url": "https://dirtfish.com/rally/wrc/project-rally-one-picks-its-monte-carlo-drivers/"
+    },
     {
       "title": "MOMENTOUS DEAL SECURES LONG-TERM FUTURE FOR FIA RALLY-RAID WORLD CHAMPIONSHIP",
       "source": "FIA",
