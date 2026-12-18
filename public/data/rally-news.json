@@ -1,6 +1,6 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2026-12-18T05:23:41.719Z",
+  "updatedAt": "2026-12-18T12:45:23.781Z",
   "status": "ok",
   "articleCount": 46,
   "sources": [
@@ -31,6 +31,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "Mikkelsen and Suninen to form Škoda’s 2027 WRC lineup?",
+      "source": "DirtFish",
+      "sourceType": "INDEPENDENT",
+      "publishedAt": "2026-12-18T09:35:56.000Z",
+      "url": "https://dirtfish.com/rally/wrc/mikkelsen-and-suninen-to-form-skodas-2027-wrc-lineup/"
+    },
     {
       "title": "Project Rally One picks its Monte Carlo drivers",
       "source": "DirtFish",
@@ -345,13 +352,6 @@
       "sourceType": "OFFICIAL",
       "publishedAt": "2026-11-18T16:28:00.000Z",
       "url": "https://www.fia.com/news/35th-abu-dhabi-desert-challenge-ventures-west-al-sila-and-hosts-fia-world-rally-raid"
-    },
-    {
-      "title": "Team bosses react to WRC 2027’s sporting changes",
-      "source": "DirtFish",
-      "sourceType": "INDEPENDENT",
-      "publishedAt": "2026-11-18T12:34:34.000Z",
-      "url": "https://dirtfish.com/rally/wrc/team-bosses-react-to-wrc-2027s-sporting-changes/"
     }
   ]
 }
