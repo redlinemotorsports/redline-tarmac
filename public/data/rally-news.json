@@ -1,6 +1,6 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2026-12-18T12:45:23.781Z",
+  "updatedAt": "2026-12-18T18:07:34.706Z",
   "status": "ok",
   "articleCount": 46,
   "sources": [
@@ -31,6 +31,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "What M-Sport expects from McErlean and Armstrong",
+      "source": "DirtFish",
+      "sourceType": "INDEPENDENT",
+      "publishedAt": "2026-12-18T16:11:25.000Z",
+      "url": "https://dirtfish.com/rally/wrc/what-m-sport-expects-from-mcerlean-and-armstrong/"
+    },
     {
       "title": "Mikkelsen and Suninen to form Škoda’s 2027 WRC lineup?",
       "source": "DirtFish",
@@ -345,13 +352,6 @@
       "sourceType": "INDEPENDENT",
       "publishedAt": "2026-11-19T09:02:16.000Z",
       "url": "https://dirtfish.com/rally/wrc/wrc-promoters-rationale-for-the-2027-changes/"
-    },
-    {
-      "title": "35th Abu Dhabi Desert Challenge ventures west to Al-Sila’ and hosts FIA World Rally-Raid Championship (W2RC) finale",
-      "source": "FIA",
-      "sourceType": "OFFICIAL",
-      "publishedAt": "2026-11-18T16:28:00.000Z",
-      "url": "https://www.fia.com/news/35th-abu-dhabi-desert-challenge-ventures-west-al-sila-and-hosts-fia-world-rally-raid"
     }
   ]
 }
