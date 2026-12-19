@@ -1,8 +1,8 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2026-12-19T18:26:15.669Z",
+  "updatedAt": "2026-12-19T22:09:35.993Z",
   "status": "ok",
-  "articleCount": 46,
+  "articleCount": 45,
   "sources": [
     {
       "name": "FIA",
@@ -345,13 +345,6 @@
       "sourceType": "OFFICIAL",
       "publishedAt": "2026-11-20T08:35:00.000Z",
       "url": "https://www.fia.com/news/jamaicas-motor-sport-landscape-strengthened-fia-training-programme"
-    },
-    {
-      "title": "Project RallyOne to debut at next week’s Spa Rally",
-      "source": "DirtFish",
-      "sourceType": "INDEPENDENT",
-      "publishedAt": "2026-11-19T20:02:28.000Z",
-      "url": "https://dirtfish.com/rally/wrc/project-rallyone-to-debut-at-next-weeks-spa-rally/"
     }
   ]
 }
