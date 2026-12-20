@@ -1,6 +1,6 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2026-12-20T13:19:47.335Z",
+  "updatedAt": "2026-12-20T18:22:36.765Z",
   "status": "ok",
   "articleCount": 44,
   "sources": [
@@ -31,6 +31,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "WRT Rally1 Spain unveils design of its 2027 WRC car",
+      "source": "DirtFish",
+      "sourceType": "INDEPENDENT",
+      "publishedAt": "2026-12-20T18:13:11.000Z",
+      "url": "https://dirtfish.com/rally/wrc/wrt-rally1-spain-unveils-design-of-its-2027-wrc-car/"
+    },
     {
       "title": "Ford makes key decision on its 2029 Rally1 car",
       "source": "DirtFish",
@@ -331,13 +338,6 @@
       "sourceType": "INDEPENDENT",
       "publishedAt": "2026-11-22T09:43:31.000Z",
       "url": "https://dirtfish.com/rally/wrc/how-wrc-crews-relax-on-road-sections/"
-    },
-    {
-      "title": "Hyundai closing on Rally1 return with WRC Kit",
-      "source": "DirtFish",
-      "sourceType": "INDEPENDENT",
-      "publishedAt": "2026-11-20T16:08:03.000Z",
-      "url": "https://dirtfish.com/rally/wrc/hyundai-closing-on-rally1-return-with-wrc-kit/"
     }
   ]
 }
