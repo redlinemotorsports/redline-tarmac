@@ -1,8 +1,8 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2026-12-21T08:54:40.919Z",
+  "updatedAt": "2026-12-21T18:57:45.912Z",
   "status": "ok",
-  "articleCount": 44,
+  "articleCount": 45,
   "sources": [
     {
       "name": "FIA",
@@ -31,6 +31,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "Suninen and Sarrazin to drive Rally1 Škodas in 2027",
+      "source": "DirtFish",
+      "sourceType": "INDEPENDENT",
+      "publishedAt": "2026-12-21T12:24:12.000Z",
+      "url": "https://dirtfish.com/rally/wrc/suninen-and-sarrazin-to-drive-rally1-skodas-in-2027/"
+    },
     {
       "title": "WRT Rally1 Spain unveils design of its 2027 WRC car",
       "source": "DirtFish",
