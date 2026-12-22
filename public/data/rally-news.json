@@ -1,8 +1,8 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2026-12-22T16:46:41.990Z",
+  "updatedAt": "2026-12-22T21:58:13.797Z",
   "status": "ok",
-  "articleCount": 44,
+  "articleCount": 45,
   "sources": [
     {
       "name": "FIA",
@@ -31,6 +31,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "Our Top 10 WRC drivers of 2026",
+      "source": "DirtFish",
+      "sourceType": "INDEPENDENT",
+      "publishedAt": "2026-12-22T17:10:49.000Z",
+      "url": "https://dirtfish.com/rally/wrc/our-top-10-wrc-drivers-of-2026/"
+    },
     {
       "title": "Suninen and Sarrazin to drive Rally1 Škodas in 2027",
       "source": "DirtFish",
