@@ -1,8 +1,8 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2026-12-23T17:17:34.237Z",
+  "updatedAt": "2026-12-23T22:56:23.468Z",
   "status": "ok",
-  "articleCount": 45,
+  "articleCount": 44,
   "sources": [
     {
       "name": "FIA",
@@ -338,13 +338,6 @@
       "sourceType": "INDEPENDENT",
       "publishedAt": "2026-11-24T09:33:59.000Z",
       "url": "https://dirtfish.com/rally/wrc/lancia-closing-on-rally1-wrc-kit-for-2027/"
-    },
-    {
-      "title": "Lancia’s WRC future “not affected” by Stellantis cutbacks",
-      "source": "DirtFish",
-      "sourceType": "INDEPENDENT",
-      "publishedAt": "2026-11-23T20:48:40.000Z",
-      "url": "https://dirtfish.com/rally/wrc/lancias-wrc-future-not-affected-by-stellantis-cutbacks/"
     }
   ]
 }
