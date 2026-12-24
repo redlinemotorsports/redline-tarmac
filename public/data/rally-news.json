@@ -1,8 +1,8 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2026-12-24T03:15:15.120Z",
+  "updatedAt": "2026-12-24T10:31:43.599Z",
   "status": "ok",
-  "articleCount": 44,
+  "articleCount": 43,
   "sources": [
     {
       "name": "FIA",
@@ -331,13 +331,6 @@
       "sourceType": "OFFICIAL",
       "publishedAt": "2026-11-24T17:33:00.000Z",
       "url": "https://www.fia.com/news/loeb-and-kristoffersson-headline-inaugural-fia-rallycross-world-cup-entry-list-revealed"
-    },
-    {
-      "title": "Lancia closing on Rally1 WRC Kit for 2027",
-      "source": "DirtFish",
-      "sourceType": "INDEPENDENT",
-      "publishedAt": "2026-11-24T09:33:59.000Z",
-      "url": "https://dirtfish.com/rally/wrc/lancia-closing-on-rally1-wrc-kit-for-2027/"
     }
   ]
 }
