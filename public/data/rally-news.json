@@ -1,8 +1,8 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2026-12-25T10:32:56.020Z",
+  "updatedAt": "2026-12-25T17:45:55.082Z",
   "status": "ok",
-  "articleCount": 43,
+  "articleCount": 41,
   "sources": [
     {
       "name": "FIA",
@@ -317,20 +317,6 @@
       "sourceType": "OFFICIAL",
       "publishedAt": "2026-11-26T15:55:00.000Z",
       "url": "https://www.fia.com/news/have-your-say-fia-and-wrc-invite-fans-vote-their-favourite-fia-wrc-event-2026"
-    },
-    {
-      "title": "FIA announces Moza Racing as official partner of the FIA Esports Global Rally Tour Finals in Shanghai",
-      "source": "FIA",
-      "sourceType": "OFFICIAL",
-      "publishedAt": "2026-11-25T15:56:00.000Z",
-      "url": "https://www.fia.com/news/fia-announces-moza-racing-official-partner-fia-esports-global-rally-tour-finals-shanghai"
-    },
-    {
-      "title": "Škoda evaluating Rally1 WRC Kit for 2027",
-      "source": "DirtFish",
-      "sourceType": "INDEPENDENT",
-      "publishedAt": "2026-11-25T15:44:00.000Z",
-      "url": "https://dirtfish.com/rally/wrc/skoda-evaluating-rally1-wrc-kit-for-2027/"
     }
   ]
 }
