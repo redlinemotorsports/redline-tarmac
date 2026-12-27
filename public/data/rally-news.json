@@ -1,6 +1,6 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2026-12-27T07:15:50.267Z",
+  "updatedAt": "2026-12-27T14:38:43.714Z",
   "status": "ok",
   "articleCount": 38,
   "sources": [
@@ -31,6 +31,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "Mitsubishi’s WRC return that never happened",
+      "source": "DirtFish",
+      "sourceType": "INDEPENDENT",
+      "publishedAt": "2026-12-27T10:07:26.000Z",
+      "url": "https://dirtfish.com/rally/wrc/mitsubishis-wrc-return-that-never-happened/"
+    },
     {
       "title": "When the world champions suddenly had to job hunt",
       "source": "DirtFish",
@@ -289,13 +296,6 @@
       "sourceType": "OFFICIAL",
       "publishedAt": "2026-11-27T15:34:00.000Z",
       "url": "https://www.fia.com/news/toyotas-quintero-and-short-secure-w2rc-drivers-and-navigators-titles-35th-abu-dhabi-desert"
-    },
-    {
-      "title": "Toyota enters three Rally1 drivers into Monte Carlo prep event",
-      "source": "DirtFish",
-      "sourceType": "INDEPENDENT",
-      "publishedAt": "2026-11-27T09:50:55.000Z",
-      "url": "https://dirtfish.com/rally/wrc/toyota-enters-three-rally1-drivers-into-monte-carlo-prep-event/"
     }
   ]
 }
