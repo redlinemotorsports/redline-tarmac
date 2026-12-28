@@ -1,8 +1,8 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2026-12-28T06:33:35.190Z",
+  "updatedAt": "2026-12-28T17:49:19.179Z",
   "status": "ok",
-  "articleCount": 37,
+  "articleCount": 38,
   "sources": [
     {
       "name": "FIA",
@@ -31,6 +31,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "How close M-Sport got to quitting WRC",
+      "source": "DirtFish",
+      "sourceType": "INDEPENDENT",
+      "publishedAt": "2026-12-28T11:00:43.000Z",
+      "url": "https://dirtfish.com/rally/wrc/how-close-m-sport-got-to-quitting-wrc/"
+    },
     {
       "title": "Mitsubishi’s WRC return that never happened",
       "source": "DirtFish",
