@@ -1,8 +1,8 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2026-12-29T09:36:39.624Z",
+  "updatedAt": "2026-12-29T18:01:16.817Z",
   "status": "ok",
-  "articleCount": 38,
+  "articleCount": 39,
   "sources": [
     {
       "name": "FIA",
@@ -31,6 +31,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "What became of Toyota’s original junior driver",
+      "source": "DirtFish",
+      "sourceType": "INDEPENDENT",
+      "publishedAt": "2026-12-29T09:50:12.000Z",
+      "url": "https://dirtfish.com/rally/wrc/what-became-of-toyotas-original-junior-driver/"
+    },
     {
       "title": "How close M-Sport got to quitting WRC",
       "source": "DirtFish",
