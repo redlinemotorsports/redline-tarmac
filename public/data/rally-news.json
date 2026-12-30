@@ -1,6 +1,6 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2026-12-30T06:27:43.189Z",
+  "updatedAt": "2026-12-30T15:10:33.339Z",
   "status": "ok",
   "articleCount": 39,
   "sources": [
@@ -31,6 +31,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "Three drivers but one seat in a WRC season",
+      "source": "DirtFish",
+      "sourceType": "INDEPENDENT",
+      "publishedAt": "2026-12-30T09:12:50.000Z",
+      "url": "https://dirtfish.com/rally/wrc/three-drivers-but-one-seat-in-a-wrc-season/"
+    },
     {
       "title": "What became of Toyota’s original junior driver",
       "source": "DirtFish",
@@ -296,13 +303,6 @@
       "sourceType": "INDEPENDENT",
       "publishedAt": "2026-12-01T09:01:34.000Z",
       "url": "https://dirtfish.com/rally/wrc/whats-new-on-hyundais-updated-i20-n-rally2-evo/"
-    },
-    {
-      "title": "FIA confirms seven-round calendar for 75th European Rally Championship season",
-      "source": "FIA",
-      "sourceType": "OFFICIAL",
-      "publishedAt": "2026-11-30T10:11:00.000Z",
-      "url": "https://www.fia.com/news/fia-confirms-seven-round-calendar-75th-european-rally-championship-season"
     }
   ]
 }
