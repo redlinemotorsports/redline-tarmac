@@ -1,6 +1,6 @@
 {
   "provider": "FIA, DirtFish, Autosport and Motorsport.com RSS",
-  "updatedAt": "2027-01-01T08:19:49.647Z",
+  "updatedAt": "2027-01-01T17:25:14.197Z",
   "status": "ok",
   "articleCount": 38,
   "sources": [
@@ -31,6 +31,13 @@
     }
   ],
   "articles": [
+    {
+      "title": "WRC Promoter’s planned changes for fans in 2027",
+      "source": "DirtFish",
+      "sourceType": "INDEPENDENT",
+      "publishedAt": "2027-01-01T09:42:49.000Z",
+      "url": "https://dirtfish.com/rally/wrc/wrc-promoters-planned-changes-for-fans-in-2027/"
+    },
     {
       "title": "Three drivers but one seat in a WRC season",
       "source": "DirtFish",
@@ -289,13 +296,6 @@
       "sourceType": "OFFICIAL",
       "publishedAt": "2026-12-04T09:13:00.000Z",
       "url": "https://www.fia.com/news/fia-rallycross-world-cup-indonesia-preview"
-    },
-    {
-      "title": "Will Rovanperä struggle with the same WRC issue in 2027?",
-      "source": "DirtFish",
-      "sourceType": "INDEPENDENT",
-      "publishedAt": "2026-12-02T09:01:52.000Z",
-      "url": "https://dirtfish.com/rally/wrc/will-rovanpera-struggle-with-the-same-wrc-issue-in-2027/"
     }
   ]
 }
